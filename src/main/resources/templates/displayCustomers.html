@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" layout:decorate="layouts/defaultLayout">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer List</title>
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h2>Customer List</h2>
+    <table border="2" "table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Address</th>
+            </tr>
+        </thead>
+        <tbody id="customerTableBody">
+            <!-- Customer data will be dynamically inserted here -->
+        </tbody>
+    </table>
+
+    <script>
+        fetch('/api/customers')
+            .then(response => response.json())
+            .then(customers => {
+                const customerTableBody = document.getElementById('customerTableBody');
+                customers.forEach(customer => {
+                    const row = `<tr>
+                        <td>${customer.id}</td>
+                        <td>${customer.name}</td>
+                        <td>${customer.address}</td>
+                    </tr>`;
+                    customerTableBody.insertAdjacentHTML('beforeend', row);
+                });
+            })
+            .catch(error => console.error('Error fetching customers:', error));
+    </script>
+</body>
+</html>

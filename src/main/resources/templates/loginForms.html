@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html layout:decorate="layouts/loginPageDefault">
+	
+	
+	<body> 
+		
+		<div class="container my-5" layout:fragment="content">
+			
+		<form action="#" method="post" th:action="@{processLogin}" th:object="${loginModel}">
+			
+			<div class ="mb-3"> 
+				<input type="radio" id="customer" name="userType" value="customer" checked>
+				        <label for="customer">Customer</label><br>
+				        <input type="radio" id="employee" name="userType" value="employee">
+				        <label for="employee">Employee</label>						<br>
+						<input type="radio" id="admin" name="userType" value="admin">
+						 <label for="admin">admin</label><br>
+			</div>
+			
+		  <div class="mb-3">
+			
+			
+		    <label for="username" class="form-label">Username</label>
+		    <input th:field="*{username}"type="text" class="form-control" id="userame" aria-describedby="usernameHelp">
+		    <div id="usernameHelp" class="form-text">We'll never share your email with anyone else.</div>
+			<p class="alert alert-danger" th:if"${#fields.hasErrors('username')}" th:errors="*{username}">Username error</p>
+		  </div>
+		  
+		  <div class="mb-3">
+		    <label for="password" class="form-label">Password</label>
+		    <input th:field="*{password}" type="text" class="form-control" id="password">
+			<p class="alert alert-danger" th:if"${#fields.hasErrors('passwords')}" th:errors="*{password}">Username error</p>
+		 </div>
+		  
+		  <button type="submit" class="btn btn-primary">Login</button>
+		  
+	   </form>
+		
+		</div>
+		
+	</body>
+</html>

@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room List</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Include CSS file for styling -->
+</head>
+<body>
+    <h1>Room List</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Room ID</th>
+                <th>Hotel ID</th>
+                <th>Price</th>
+                <th>Amenities</th>
+                <th>Capacity</th>
+                <th>Sea View</th>
+                <th>Mountain View</th>
+                <th>Extendable</th>
+                <th>Problems</th>
+            </tr>
+        </thead>
+        <tbody id="roomTableBody">
+            <!-- Room data will be dynamically inserted here -->
+        </tbody>
+    </table>
+
+    <script>
+        // Fetch room data from the backend API
+        fetch('/api/rooms')
+            .then(response => response.json())
+            .then(rooms => {
+                const roomTableBody = document.getElementById('roomTableBody');
+                rooms.forEach(room => {
+                    const row = `<tr>
+                        <td>${room.roomId}</td>
+                        <td>${room.hotelId}</td>
+                        <td>${room.price}</td>
+                        <td>${room.amenities}</td>
+                        <td>${room.capacity}</td>
+                        <td>${room.seaView ? 'Yes' : 'No'}</td>
+                        <td>${room.mountainView ? 'Yes' : 'No'}</td>
+                        <td>${room.extendable ? 'Yes' : 'No'}</td>
+                        <td>${room.problems}</td>
+                    </tr>`;
+                    roomTableBody.insertAdjacentHTML('beforeend', row);
+                });
+            })
+            .catch(error => console.error('Error fetching rooms:', error));
+    </script>
+</body>
+</html>

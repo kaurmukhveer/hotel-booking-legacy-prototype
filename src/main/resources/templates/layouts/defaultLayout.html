@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns="http://thymeleaf.org">
+	
+	<head>
+		<meta charset="UTF-8">
+		<title>loginForms</title>
+		<link href="/css/bootstrap.min.css" rel="stylesheet">
+	
+	</head>
+	
+	
+	
+	<body>
+		<!--commonheader-->
+		<div th:replace="layouts/commonHeader :: header">My Header goes here</div>
+		<!--content of the page that must be rendered, inserted dynamically by loginformor login result-->
+		
+		<section layout:fragment="content">
+			<p>Replace this with a page that has layout:fragment="content"</p>
+		</section>
+		<!--commonfooter-->
+		<div th:replace="layouts/commonFooter :: footer">My footer goes here</div>
+		<script src="/js/bootstrap.bundle.js"></script>
+	</body>
+	
+</html>

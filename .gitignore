@@ -1,0 +1,52 @@
+# ====================================================================
+# Compiled Build Outputs & Dependencies
+# ====================================================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Block loose backup archives and class files
+*.zip
+*.tar.gz
+*.class
+
+
+# ====================================================================
+# IDE & Local Workspace Settings
+# ====================================================================
+### Spring Tool Suite (STS) & Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### Visual Studio Code ###
+.vscode/
+
+# ====================================================================
+# System Clutter & Administrative Logs
+# ====================================================================
+HELP.md
+Thumbs.db
+Desktop.ini
+.DS_Store

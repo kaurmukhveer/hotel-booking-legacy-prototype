@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Hotel Room Search</h2>
+        <form id="searchForm">
+            <div class="form-group">
+                <label for="checkInDate">Check-In Date:</label>
+                <input type="date" id="checkInDate" name="checkInDate" required>
+            </div>
+            <div class="form-group">
+                <label for="checkOutDate">Check-Out Date:</label>
+                <input type="date" id="checkOutDate" name="checkOutDate" required>
+            </div>
+            <div class="form-group">
+                <label for="roomType">Room Type:</label>
+                <select id="roomType" name="roomType">
+                    <option value="single">Single</option>
+                    <option value="double">Double</option>
+                    <!-- Add more room types as needed -->
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="amenities">Amenities:</label>
+                <input type="text" id="amenities" name="amenities" placeholder="Separate by comma">
+            </div>
+            <button type="submit">Search</button>
+        </form>
+        
+        <div id="searchResults" class="hidden">
+            <h3>Search Results</h3>
+            <ul id="resultsList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
