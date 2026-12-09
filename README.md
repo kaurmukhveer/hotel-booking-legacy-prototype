@@ -1,17 +1,15 @@
-# Hotel Management Full-Stack Web Application Prototype 🏨
+# Hotel Reservation Backend (Academic Project) 🏨
 
 ## Project Overview
 
-This project is a Java and Spring Boot hotel management application prototype developed as part of a collaborative academic learning project.
+A Java and Spring Boot hotel management prototype developed as a collaborative academic team project. Backend components were implemented; the full application was not completed, and the intended front end was presented as a recorded walkthrough.
 
-The project focused on exploring:
+The project focused on:
 - backend application structure
-- frontend-to-backend integration
-- database connectivity
+- database connectivity with PostgreSQL
 - layered software architecture
+- frontend-to-backend integration design
 - collaborative development workflows
-
-Although the final application prototype was not fully completed, the project provided valuable hands-on exposure to backend systems and software development practices.
 
 ---
 
@@ -38,44 +36,27 @@ The application followed a layered structure separating:
 - database access
 - application models
 
-This helped introduce important backend concepts such as:
-- modular organization
-- separation of concerns
-- backend-to-database workflows
-- scalable application structure
+This structure applied backend concepts such as modular organization, separation of concerns and backend-to-database workflows.
 
 ---
 
-# My Contributions & Learning
+# My Contributions
 
-My primary learning and hands-on experience included:
-- implementing backend components while learning Spring Boot concepts
-- working with controller-service-model architecture
-- connecting backend workflows to the database layer
-- learning frontend-to-backend API integration concepts
-- participating in collaborative project discussions
-
-This project involved significant learning through experimentation, tutorials, debugging, and team collaboration.
+- Built backend components (controllers, services and models) in Spring Boot
+- Connected backend workflows to the PostgreSQL database layer
+- Worked through frontend-to-backend API integration concepts
+- Participated in collaborative project discussions
 
 ---
 
-# Key Lessons Learned
+# Key Lessons
 
-One of the biggest lessons from this project was understanding the importance of:
-- incremental testing
-- validating components independently
-- debugging systems step-by-step
-- verifying configurations early during development
-
-This experience improved my understanding of backend workflows and software testing practices.
+- Test incrementally and validate components independently
+- Debug systems step by step
+- Verify configurations early in development
 
 ---
 
-# Project Reflection
+# Related
 
-Although I no longer remember every implementation detail from this project, it played an important role in introducing me to:
-- backend application architecture
-- API integration workflows
-- database connectivity concepts
-- debugging and testing challenges
-- collaborative software development
+- [Hotel Booking: Relational Design](https://github.com/kaurmukhveer/hotel-booking-relational-design): the ER model and PostgreSQL schema for the same system
